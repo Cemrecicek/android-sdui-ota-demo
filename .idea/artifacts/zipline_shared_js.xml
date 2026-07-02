@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="zipline-shared-js">
+    <output-path>$PROJECT_DIR$/zipline-shared/build/libs</output-path>
+    <root id="archive" name="zipline-shared-js.jar">
+      <element id="module-output" name="ZiplineSduiDemo.zipline-shared.jsMain" />
+    </root>
+  </artifact>
+</component>
